@@ -1,0 +1,30 @@
+name: Bug report
+description: Tell us what went wrong in the screensaver or live player.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove private addresses, invitation links and QR codes from screenshots and logs.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did you see it?
+      options:
+        - Windows screensaver
+        - Kairo Live host
+        - Kairo Live viewer
+        - Build or installation
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include what you expected and how to reproduce it. For visual issues, note the camera, Kairo time and day length.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Include the version or commit, Windows version, GPU, monitor layout and browser if relevant.

@@ -1,0 +1,3 @@
+LICENSE text eol=lf
+Kairo/*.h linguist-language=C++
+Kairo/*.glsl.h linguist-language=GLSL

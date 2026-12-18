@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest a change to the city or Kairo Live.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the experience you want and what it would improve.
+    validations:
+      required: true

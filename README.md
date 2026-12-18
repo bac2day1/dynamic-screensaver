@@ -8,7 +8,8 @@
 <p align="center">
   <a href="#build-and-run"><strong>Build and run</strong></a> &nbsp; · &nbsp;
   <a href="#kairo-live"><strong>Watch on another device</strong></a> &nbsp; · &nbsp;
-  <a href="Kairo%20Junction%20-%20Guide.md"><strong>Full guide</strong></a>
+  <a href="Kairo%20Junction%20-%20Guide.md"><strong>Full guide</strong></a> &nbsp; · &nbsp;
+  <a href="LICENSE"><strong>AGPL-3.0</strong></a>
 </p>
 
 ## From sunrise to the last bowl of ramen
@@ -85,3 +86,9 @@ Start-Process -FilePath '.\Kairo Junction.scr' -WindowStyle Hidden -Wait -Argume
 ```
 
 Open **jellyfish00000.bmp**. The [guide](Kairo%20Junction%20-%20Guide.md#source-and-captures) covers other camera angles, capture times and multi-monitor framing.
+
+## Community and license
+
+- [Report a bug or suggest a feature](https://github.com/bac2day1/dynamic-screensaver/issues/new/choose). For a visual glitch, include the camera view and Kairo time.
+- [Contribute a change](CONTRIBUTING.md) or [report a security issue privately](SECURITY.md).
+- Kairo Junction and Kairo Live are licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`). Third-party dependencies retain their own licenses.
