@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+    margin: 0; color: #fff; background: #06090f;
+    font: 500 15px/1.45 "Segoe UI", system-ui, sans-serif;
+    color-scheme: light dark;
+}
+video, header, main { position: fixed; inset: 0; }
+video { width: 100%; height: 100%; object-fit: contain; }
+header, .brand, nav, button { display: flex; align-items: center; }
+header {
+    z-index: 1; bottom: auto; justify-content: space-between; gap: 8px;
+    padding: max(16px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 54px max(20px, env(safe-area-inset-left));
+    background: linear-gradient(#000c, transparent); transition: opacity .35s;
+}
+body.resting { cursor: none; }
+.resting header:not(:focus-within) { opacity: 0; pointer-events: none; }
+.brand { gap: 10px; text-transform: uppercase; font-size: 14px; font-weight: 700; letter-spacing: .13em; }
+.brand svg { width: 31px; fill: #76f1df; }
+.brand b { font-weight: 400; }
+#live { color: #91ffe0; font-size: 11px; letter-spacing: .1em; }
+#live::before { content: "●"; margin-right: 5px; }
+nav { gap: 8px; }
+button {
+    padding: 0 14px; min-height: 44px; min-width: 44px; gap: 9px;
+    font: inherit; font-size: 14px; border-radius: 25px; cursor: pointer;
+    color: #fff; background: #111929bb; border: 1px solid #ffffff45; justify-content: center;
+}
+button:hover { border-color: #76f1df; }
+button svg { width: 20px; stroke: currentColor; stroke-width: 1.8; fill: none; }
+#expand { padding: 0; }
+#camera[aria-pressed="true"] { background: #91ffe0; color: #102433; }
+#notice {
+    position: fixed; left: 50%; bottom: 8%; transform: translateX(-50%);
+    padding: 10px 18px; background: #111929e6; border-radius: 24px; text-align: center;
+}
+main {
+    display: grid; place-content: center; justify-items: center; gap: 20px;
+    background: radial-gradient(ellipse at 50% 115%, #243652ad, #06090fec 80%);
+    text-align: center; padding: 24px; letter-spacing: .02em;
+}
+dialog {
+    position: fixed; border: none; border-radius: 24px; padding: 30px;
+    width: min(92vw, 404px); text-align: center;
+    color: #152536; background: #f7fafc; box-shadow: 0 15px 70px #0006;
+}
+dialog::backdrop { background: #050b17b8; backdrop-filter: blur(8px); }
+form[method="dialog"] button { position: absolute; right: 4px; top: 4px; color: inherit; background: none; border: none; font-size: 24px; }
+h1 { font-size: 21px; line-height: 1.2; margin: 8px 0 0; }
+dialog p { margin: 12px 0; }
+dialog img { width: min(220px, 100%); border-radius: 14px; }
+dialog a { display: block; font-size: 13px; color: inherit; overflow-wrap: anywhere; margin: 10px auto 18px; }
+#copy, #action, #applyDay { background: #8cf3da; color: #0b2733; margin: auto; font-weight: 650; padding: 0 28px; }
+#presets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 20px 0; }
+#presets button, #minutes { background: transparent; color: inherit; border: 1px solid #8394a880; padding: 0 4px; }
+#presets button[aria-pressed="true"] { background: #107061; color: #fff; border-color: transparent; }
+#minutes { width: 100%; font: inherit; min-height: 44px; border-radius: 12px; text-align: center; margin-top: 6px; }
+#minutes:focus-visible, #presets button:hover { outline: 2px solid #25a894; }
+#applyDay { margin-top: 20px; width: 100%; }
+#dayError { color: #c13828; }
+.note { opacity: .76; font-size: 12px; margin-bottom: 0; }
+@media (prefers-color-scheme: dark) {
+    dialog { color: #edf7ff; background: #142136; }
+    #dayError { color: #ffb5a9; }
+}
+@media (max-width: 1060px) {
+    #share span { display: none; }
+    #share { padding: 0; }
+    .brand { font-size: 12px; gap: 6px; }
+    .brand b { display: block; }
+}
+@media (max-width: 720px) {
+    header { padding-inline: 10px; }
+    nav { gap: 4px; }
+    #camera { padding: 0 10px; font-size: 12px; }
+    #camera svg, .brand > span:first-of-type { display: none; }
+    #live { font-size: 10px; letter-spacing: 0; }
+    #day span { display: none; }
+    #day { padding: 0; }
+}
+@media (max-width: 410px) {
+    header { flex-wrap: wrap; }
+    nav { margin-left: auto; }
+    #daySettings { padding-inline: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    header { transition: none; }
+}

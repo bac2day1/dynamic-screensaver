@@ -1,0 +1,19 @@
+# Local Windows builds and editor state
+*.scr
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.tmp
+.vs/
+.vscode/
+
+# Captures and local settings
+*.bmp
+*.mp4
+*.log
+.env
+.env.*
+!.env.example
